@@ -1,0 +1,53 @@
+/* CSS is how you can add style to your website, such as colors, fonts, and positioning of your
+   HTML content. To learn how to do something, just try searching Google for questions like
+   "how to change link color." */
+
+
+body {
+  background-color:#040716;
+}
+
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+.container div {
+  display: flex;
+  position: relative;
+  margin: 10px 10px;
+  padding: 20px;
+  border-radius: 10px;
+  flex-grow: 1;
+  justify-content: center;
+  align-items: center;
+}
+
+.container div p {
+  position: absolute;
+}
+
+.date {
+  position: relative;
+  bottom: 20px;
+  right: 0px;
+  margin-bottom: 1.5em;
+  margin-right: -2em;
+  transform: rotate(-90deg);
+  font-size: 2.5em;
+  z-index: 99;
+  color: #f4f3ee;
+  font-family: 'Bitcount Grid Double';
+  }
+
+.logotop{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f4f3ee;
+  border-radius: 10px;
+  width: 100%;
+  }
+
